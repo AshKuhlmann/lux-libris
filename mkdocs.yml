@@ -1,0 +1,98 @@
+site_name: Lux Libris
+site_url: https://ashkuhlmann.github.io/lux-libris/
+site_author: Ash Kuhlmann
+site_description: Open-source implementations and worked exercises for textbook topics.
+
+repo_name: AshKuhlmann/lux-libris
+repo_url: https://github.com/AshKuhlmann/lux-libris
+
+theme:
+  name: material
+  icon:
+    logo: fontawesome/solid/book-open
+  font:
+    text: Roboto
+    code: Roboto Mono
+  palette:
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+      primary: teal
+      accent: amber
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+      primary: teal
+      accent: amber
+  features:
+    - content.code.annotate
+    - content.code.copy
+    - content.code.select
+    - navigation.footer
+    - navigation.indexes
+    - navigation.sections
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - toc.follow
+
+markdown_extensions:
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - attr_list
+  - admonition
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+plugins:
+  - search:
+      lang: en
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/AshKuhlmann
+
+copyright: Copyright &copy; 2026 Ash Kuhlmann
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Home: index.md
+  - Biotechnology:
+      - biotechnology/index.md
+      - Sequence Analysis:
+          - biotechnology/sequence-analysis/index.md
+      - Molecular Biology:
+          - biotechnology/molecular-biology/index.md
+      - Genomics:
+          - biotechnology/genomics/index.md
+      - Protein Structure:
+          - biotechnology/protein-structure/index.md
+      - Bioinformatics Tools:
+          - biotechnology/bioinformatics-tools/index.md
